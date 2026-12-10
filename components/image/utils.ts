@@ -1,23 +1,26 @@
-import { MainImage, NewsApiImage, NutritionAppImage, PersonalBinImage, PureTodoImage, PymetaheuristicsImage, Talk2WebImage, TodolistImage } from ".";
+import {
+  BookloudImage,
+  CashlyticsImage,
+  CitadelImage,
+  MainImage,
+  PymetaheuristicsImage,
+  TetherImage,
+} from ".";
 
 export default function getImage(image: string) {
   switch (image) {
     case "main":
       return MainImage;
-    case "news-api":
-      return NewsApiImage;
+    case "tether":
+      return TetherImage;
+    case "cashlytics":
+      return CashlyticsImage;
+    case "citadel":
+      return CitadelImage;
+    case "bookloud":
+      return BookloudImage;
     case "pymetaheuristics":
       return PymetaheuristicsImage;
-    case "todolist":
-      return TodolistImage;
-    case "talktoweb":
-      return Talk2WebImage;
-    case "personal-bin":
-      return PersonalBinImage;
-    case "nutrition-app":
-      return NutritionAppImage;
-    case "pure-todo":
-      return PureTodoImage;
     default:
       return MainImage;
   }
