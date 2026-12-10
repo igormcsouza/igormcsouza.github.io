@@ -129,57 +129,68 @@
   ],
   "portifolio": [
     {
-      "name": "Talk2Web",
-      "image": "talktoweb",
-      "description": "Project to facilitate interactions with web pages, youtube videos and online pdfs. I needed a way to have chatgpt but with the knowledge of those documents, so I created this project which works wonderfully!",
+      "name": "Tether",
+      "tagline": "LLM-Native Micro-Harness",
+      "image": "tether",
+      "description": "A headless-first harness that lets small local models (like 9B Ollama models) and frontier LLMs execute real coding tasks within a tiny prompt budget — featuring a single act tool, SQLite-backed context folding, and deterministic verification gates.",
+      "tags": ["Python", "Local LLMs", "AI Agents", "SQLite", "PyPI"],
+      "visibility": "open-source",
       "links": {
-        "website": "https://hub.docker.com/r/igormcsouza/talk2web",
-        "github": "https://github.com/igormcsouza/talk2web"
+        "website": "https://igormcsouza.github.io/tether/",
+        "websiteLabel": "Docs",
+        "github": "https://github.com/igormcsouza/tether"
       }
     },
     {
-      "name": "Personal Bin",
-      "image": "personal-bin",
-      "description": "Some automations that I find usefull on my day by day activities. There are bash scripts and python scripts to do a lot of stuff and even use projects I build myself.",
+      "name": "Cashlytics",
+      "tagline": "Personal & Shared Finance Platform",
+      "image": "cashlytics",
+      "description": "Full-stack expense tracker with shared workspaces, automated recurring entries, credit-card billing, financial health insights, and an OAuth-protected MCP server so AI assistants can query and log finances directly. Built with Expo/React Native, FastAPI on AWS Lambda, DynamoDB, and CDK.",
+      "tags": ["FastAPI", "React Native", "AWS Serverless", "MCP + OAuth", "DynamoDB"],
+      "visibility": "private",
+      "links": {
+        "website": "https://cashlytics.softmedium.com.br",
+        "websiteLabel": "Live App",
+        "github": ""
+      }
+    },
+    {
+      "name": "Citadel",
+      "tagline": "Centralized SSO Identity Hub",
+      "image": "citadel",
+      "description": "Unified single sign-on portal powering every personal and Soft Medium application under one login. Features AWS Cognito managed login with passkey support, an app launcher, active session tracking, JWT inspection, and global sign-out — provisioned via Python AWS CDK with least-privilege IAM boundaries.",
+      "tags": ["AWS Cognito", "Passkeys / OIDC", "FastAPI", "AWS CDK", "CloudFront"],
+      "visibility": "private",
+      "links": {
+        "website": "https://citadel.igormcsouza.com.br",
+        "websiteLabel": "Live Portal",
+        "github": ""
+      }
+    },
+    {
+      "name": "Bookloud",
+      "tagline": "Audio-Synced PDF Reader & AI Tutor",
+      "image": "bookloud",
+      "description": "Android app that reads uploaded PDFs aloud with word-level highlighting synced to audio and lock-screen controls, paired with an AI chat sidebar scoped to the exact section being read. Powered by an AWS serverless SQS fan-out/fan-in pipeline with FastAPI, PyMuPDF, TTS, and DynamoDB.",
+      "tags": ["React Native", "FastAPI", "AWS SQS", "TTS", "LLM"],
+      "visibility": "open-source",
       "links": {
         "website": "",
-        "github": "https://github.com/igormcsouza/personal-bin"
-      }
-    },
-    {
-      "name": "News API",
-      "image": "news-api",
-      "description": "This is an api to fetch news from Google News. It allow users to get information about an specific topic. This tools is being used here on my website.",
-      "links": {
-        "website": "https://news-api-8597.fly.dev/docs",
-        "github": "https://github.com/igormcsouza/news-api"
-      }
-    },
-    {
-      "name": "Nutrition App",
-      "image": "nutrition-app",
-      "description": "Inspired on my wife, I developed this app to identify types of food in a plate and tell how much of each type are there, a nutritionist will love that! :D",
-      "links": {
-        "website": "",
-        "github": "https://github.com/igormcsouza/nutrition-app"
+        "websiteLabel": "",
+        "github": "https://github.com/igormcsouza/bookloud"
       }
     },
     {
       "name": "Pymetaheuristics",
+      "tagline": "Zero-Dependency Optimization Library",
       "image": "pymetaheuristics",
-      "description": "A python package to solve optimization problems using metaheuristics. It is a simple and easy to use developed to help student that are starting in this area.",
+      "description": "Metaheuristics library in plain Python with zero external dependencies for solving combinatorial and continuous optimization problems using Genetic Algorithms and Simulated Annealing — built around a clean Problem/Result API with reproducible benchmarks.",
+      "tags": ["Python", "Optimization", "Zero-Deps", "Algorithms", "PyPI"],
+      "visibility": "open-source",
       "links": {
-        "website": "https://pypi.org/project/pymetaheuristics/",
+        "website": "https://igormcsouza.github.io/pymetaheuristics/",
+        "websiteLabel": "Docs",
         "github": "https://github.com/igormcsouza/pymetaheuristics"
-      }
-    },
-    {
-      "name": "Pure Todo",
-      "image": "pure-todo",
-      "description": "Pure todo is a project to test the WSGI protocol in python, we usually use a framework to do web development, but how python deals internally with the communication? This is a project to test that and find out!",
-      "links": {
-        "website": "",
-        "github": "https://github.com/igormcsouza/pure-todo"
       }
     }
   ]
